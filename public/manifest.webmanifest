@@ -1,0 +1,20 @@
+{
+  "name": "Ôn tập & Thi thử Địa lí 12 HK1 (2026–2027)",
+  "short_name": "Địa lí 12 HK1",
+  "description": "Ứng dụng ôn tập chuyên đề, flashcard và thi thử chuẩn Ma trận GDPT 2018 hoạt động 100% offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

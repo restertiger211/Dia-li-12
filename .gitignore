@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-offline/
+
+# Generated portable binaries & offline bundles (rebuild with: npm run build:portable)
+DiaLi12-HK1-Portable.exe
+DiaLi12-HK1-Mobile-Offline.html
+portable/DiaLi12-HK1-Offline.html
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
